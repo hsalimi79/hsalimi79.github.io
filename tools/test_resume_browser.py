@@ -69,6 +69,19 @@ class ResponsiveResume(unittest.TestCase):
                 self.assertFalse(result["overflow"])
                 self.assertEqual(result["heading"], "حسین سلیمی")
 
+    def test_resume_keeps_one_download_and_readable_body_text(self):
+        # The redundant bottom CTA must not return, nor the old small body text.
+        for width in (320, 390, 900, 1440):
+            with self.subTest(width=width):
+                self.browser("set", "viewport", str(width), "900")
+                self.browser("open", self.base + "/resume/")
+                result = json.loads(self.browser("eval", "JSON.stringify({downloads:document.querySelectorAll('a[download]').length,topDownload:!!document.querySelector('.topbar a[download]'),sizes:['.profile-text','.job ul','.project ul','.skill-group p'].map(s=>parseFloat(getComputedStyle(document.querySelector(s)).fontSize))})"))
+                if isinstance(result, str):
+                    result = json.loads(result)
+                self.assertEqual(result["downloads"], 1, "Only the header download is needed")
+                self.assertTrue(result["topDownload"])
+                self.assertGreaterEqual(min(result["sizes"]), 14 if width <= 700 else 15)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

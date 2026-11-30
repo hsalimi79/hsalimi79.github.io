@@ -23,4 +23,31 @@ svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke
 @media(max-width:700px){html{scroll-padding-top:90px}.wrap{width:calc(100% - 40px)}.topbar-inner{min-height:72px;gap:12px}.identity{font-size:11px;gap:9px}.monogram{width:37px;height:37px;font-size:21px}.monogram span{right:4px;bottom:8px}.top-actions{gap:16px}.back-link{font-size:10px;gap:5px}.back-link svg{width:14px}.button-small{font-size:10px;padding:8px 12px;gap:7px}.button-small svg{width:15px}.hero-inner{padding-block:36px 28px}.hero-copy{padding-inline-start:18px}.hero h1{font-size:40px}.role{font-size:18px}.hero-description{font-size:12px;margin-top:14px}.hero-stack{font-size:15px;margin-top:20px}.hero-signature{display:none}.hero-footer{display:grid;grid-template-columns:1fr auto;gap:8px 14px;font-size:9px;padding-block:14px}.hero-footer>span:nth-child(2){grid-column:1;grid-row:2}.hero-footer>a{grid-column:2;grid-row:1/3;font-size:10px}.resume-layout{display:flex;flex-direction:column;gap:36px;padding-block:32px}.resume-content{order:1}.sidebar{order:2;border-inline-end:0;padding-inline-end:0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;column-gap:24px}.section-nav{display:none}.sidebar-section{padding-block:26px}.sidebar #skills{grid-row:1/3}.contact{padding-top:24px}.sidebar h2{font-size:17px}.section-heading h2{font-size:20px}.section-heading>span{font-size:8px;letter-spacing:1px}.section-heading{margin-bottom:18px;padding-bottom:12px}.profile-text{font-size:13px;line-height:2.25}.content-section+.content-section{margin-top:32px}.job-heading{flex-direction:row;gap:12px}.job h3{font-size:13px}.period{font-size:10px}.organization{font-size:11px}.timeline{padding-inline-start:20px}.job:before{inset-inline-start:-26px}.job ul,.project ul{font-size:12px}.project h3{font-size:16px}.project-heading{gap:16px}.project-number{font-size:27px}.project-footer{gap:10px}.technologies{font-size:10px}.download-panel{padding:20px}.footer{font-size:10px;gap:12px;padding-bottom:24px}}
 @media(max-width:380px){.wrap{width:calc(100% - 32px)}.identity-note{font-size:9px}.top-actions{gap:10px}.back-link svg{display:none}.hero h1{font-size:36px}.hero-footer{font-size:8px}.hero-footer>a{font-size:9px}.section-heading>span{letter-spacing:.5px}.job-heading{flex-direction:column;gap:3px}.sidebar{grid-template-columns:1fr}.sidebar #skills{grid-row:auto}.contact{padding-top:26px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
+/* Larger screen typography; the approved PDF and print scale stay unchanged. */
+@media screen{
+  body{font-size:17px}
+  .identity{font-size:15px}.identity-note{font-size:12px}
+  .top-actions{font-size:14px}.button{font-size:14px}.button-small{font-size:13px}
+  .role{font-size:24px}.hero-description{font-size:16px}.hero-stack{font-size:19px}
+  .hero-signature>span{font-size:24px}.hero-signature strong{font-size:59px}.hero-signature p{font-size:12px}
+  .hero-footer{font-size:13px}.section-nav>a{font-size:14px}
+  .sidebar h2{font-size:20px}.skill-group h3{font-size:14px}.skill-group p{font-size:15px}
+  .education h3{font-size:15px}.education>p{font-size:14px}.education .english-label{font-size:12px}
+  .contact>a>span{font-size:12px}.contact bdi{font-size:14px}
+  .section-heading h2{font-size:24px}.section-heading>span{font-size:11px}.profile-text{font-size:17px}
+  .job h3{font-size:17px}.period{font-size:13px}.organization{font-size:14px}
+  ul{font-size:15px}.section-intro{font-size:14px}
+  .project h3{font-size:20px}.project-heading p{font-size:13px}.project-number{font-size:33px}
+  .technologies{font-size:13px}.project-footer a{font-size:12px}.footer{font-size:13px}
+}
+@media screen and (max-width:700px){
+  .identity{font-size:13px}.identity-note{font-size:11px}.top-actions{gap:12px}
+  .back-link{font-size:12px}.button-small{font-size:12px}
+  .hero h1{font-size:42px}.role{font-size:20px}.hero-description{font-size:14px}.hero-stack{font-size:17px}
+  .hero-footer{font-size:11px}.hero-footer>a{font-size:12px}
+  .sidebar h2{font-size:19px}.section-heading h2{font-size:22px}.section-heading>span{font-size:10px}
+  .profile-text{font-size:15px}.job h3{font-size:15px}.period{font-size:12px}.organization{font-size:13px}
+  .job ul,.project ul{font-size:14px}.project h3{font-size:18px}.project-number{font-size:29px}
+  .technologies{font-size:12px}.footer{font-size:12px}
+}
 @media print{@page{size:A4;margin:15mm}html{scroll-padding:0}body{font-size:10pt}.wrap{width:100%}.topbar,.skip-link,.section-nav,.download-panel,.hero-footer>a,.footer{display:none}.hero{background:white;color:var(--ink)}.hero-inner{padding:0 0 18px;gap:20px}.hero h1{color:var(--navy);font-size:30pt}.hero-copy{padding-inline-start:15px}.role{color:var(--navy);font-size:14pt}.hero-description{color:var(--muted);font-size:10pt}.hero-stack{color:var(--teal);font-size:11pt}.hero-signature{display:none}.hero-footer{padding-block:10px;border-color:var(--line);color:var(--muted)}.resume-layout{display:grid;grid-template-columns:175px minmax(0,1fr);gap:28px;padding-block:24px 0}.sidebar{display:block;order:initial;border-top:0;border-inline-end:1px solid var(--line);padding-inline-end:20px}.resume-content{order:initial}.sidebar-section{padding-block:15px}.sidebar-section:first-of-type{padding-top:0}.sidebar h2,.section-heading h2{font-size:12pt}.skill-group+.skill-group{margin-top:15px}.skill-group p{font-size:9pt}.profile-text{font-size:10pt;line-height:2}.job,.project,.education,.skill-group{break-inside:avoid}.job-heading{flex-direction:column;gap:0}.job h3{font-size:10pt}.job ul,.project ul{font-size:9pt}.project h3{font-size:11pt}.content-section+.content-section{margin-top:25px}.project{padding-block:16px}.contact bdi{font-size:8pt}.project-footer{margin-top:12px}}
