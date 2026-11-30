@@ -56,4 +56,4 @@ jobs:
           curl -fsS -o /dev/null -w "%{http_code}\n" https://hossein-salimi.resumio.ir/
           curl -fsS https://hossein-salimi.resumio.ir/ | grep -q "</html>"
           curl -fsS https://hossein-salimi.resumio.ir/resume/ | grep -F 'id="resume-title"' > /dev/null
-          curl -fsS https://hossein-salimi.resumio.ir/resume/Hossein-Salimi-Resume-FA.pdf | sha256sum | grep -q '^14d394450154d09d41dfd2441bef37aff5067dcd6ebbee4bdabb9c0dfd50e474 '
+          curl -fsS https://hossein-salimi.resumio.ir/resume/Hossein-Salimi-Resume-FA.pdf | sha256sum | grep -q '^62ceaeaf33ac46dfba05876e5e1b8bb3687b59f644d04a01df4266eef9062f4a '

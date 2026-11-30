@@ -19,7 +19,7 @@ from urllib.request import urlopen
 
 
 ROOT = Path(__file__).resolve().parent.parent
-PDF_HASH = "14d394450154d09d41dfd2441bef37aff5067dcd6ebbee4bdabb9c0dfd50e474"
+PDF_HASH = "62ceaeaf33ac46dfba05876e5e1b8bb3687b59f644d04a01df4266eef9062f4a"
 
 
 class Document(HTMLParser):
