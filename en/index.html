@@ -507,6 +507,9 @@ details[open]>summary .details-plus{transform:rotate(45deg)}.project-details-con
 @media(max-width:760px){.showcase-caption{display:grid}}
 @media(max-width:760px){.hero-showcase{padding-bottom:6px}.showcase-web,.showcase-phone>span{display:none}.showcase-dashboard{margin-bottom:0}.showcase-caption{padding-right:16px}.showcase-phone{width:22%;top:44px}.hero .trust .link{font-size:11px}}
 @media print{.hero-showcase,.project-details>summary,.skills-details{display:none}.project-details:not([open])>.project-details-content{display:block}.client-highlights{break-inside:avoid}}
+/* Keep the resume entry and every mobile navigation action inside the screen. */
+@media(max-width:1000px){.navlinks{width:min(520px,calc(100% - 20px));gap:2px}.navlinks a{flex:1;min-width:0;justify-content:center;padding-inline:8px;white-space:normal;text-align:center;line-height:1.5}}
+.footer{flex-wrap:wrap;gap:12px}
 
 </style>
 </head>
@@ -520,6 +523,7 @@ details[open]>summary .details-plus{transform:rotate(45deg)}.project-details-con
     <nav class="navlinks" aria-label="Sections">
       <a href="#projects" data-en="Work" data-fa="نمونه‌کارها">Work</a>
       <a href="#services" class="nav-secondary" data-en="Services" data-fa="خدمات">Services</a>
+      <a href="/resume/" data-en="Technical resume" data-fa="رزومه فنی">Technical resume</a>
       <a href="#client-highlights" data-en="Client feedback" data-fa="نظر مشتری‌ها">Client feedback</a>
       <a href="#contact" class="nav-contact" data-en="Let’s talk" data-fa="گفت‌وگو کنیم">Let’s talk</a>
     </nav>
@@ -826,7 +830,7 @@ details[open]>summary .details-plus{transform:rotate(45deg)}.project-details-con
 </section>
 </main>
 
-<footer class="container footer"><span>© 2026 <b>Hossein Salimi</b></span><span data-en="Full Stack Developer · Isfahan, Iran" data-fa="توسعه‌دهنده فول‌استک · اصفهان، ایران">Full Stack Developer · Isfahan, Iran</span></footer>
+<footer class="container footer"><span>© 2026 <b>Hossein Salimi</b></span><a href="/resume/" data-en="Technical resume &amp; PDF" data-fa="رزومه فنی و دانلود PDF">Technical resume &amp; PDF</a><span data-en="Full Stack Developer · Isfahan, Iran" data-fa="توسعه‌دهنده فول‌استک · اصفهان، ایران">Full Stack Developer · Isfahan, Iran</span></footer>
 
 <script>
 const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s);
