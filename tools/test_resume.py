@@ -19,7 +19,7 @@ from urllib.request import urlopen
 
 
 ROOT = Path(__file__).resolve().parent.parent
-PDF_HASH = "62ceaeaf33ac46dfba05876e5e1b8bb3687b59f644d04a01df4266eef9062f4a"
+PDF_HASH = "4940c6227b26dc12f362a69cce7bd5947c9d374521f34c5694ff47f43ce3f118"
 
 
 class Document(HTMLParser):
@@ -70,6 +70,7 @@ class ResumeRoutes(unittest.TestCase):
             self.assertTrue(response.url.endswith("/resume/"))
             text = response.read().decode()
         doc = Document(text)
+        self.assertNotIn('از پیاده‌سازی تا استقرار', text)
         self.assertIn(("html", {"lang": "fa", "dir": "rtl"}), doc.elements)
         self.assertEqual(sum(tag == "h1" for tag, _ in doc.elements), 1)
         for name in ("Python", "Django", "React", "حسین سلیمی", "دانشگاه صنعتی اصفهان"):
