@@ -506,6 +506,18 @@ details[open]>summary .details-plus{transform:rotate(45deg)}.project-details-con
 @media(max-width:560px){.topbar .nav{width:calc(100% - 32px)}}
 @media(max-width:760px){.showcase-caption{display:grid}}
 @media(max-width:760px){.hero-showcase{padding-bottom:6px}.showcase-web,.showcase-phone>span{display:none}.showcase-dashboard{margin-bottom:0}.showcase-caption{padding-right:16px}.showcase-phone{width:22%;top:44px}.hero .trust .link{font-size:11px}}
+/* Tighter first fold: keep the work visible without wasting the lower half of the hero. */
+@media(min-width:761px){
+  .hero{padding-top:112px;padding-bottom:42px;gap:38px}
+  .hero-showcase{padding-bottom:28px}
+  #projects{padding-top:32px}
+  #projects>.container>.section-head{margin-bottom:20px}
+}
+@media(max-width:760px){
+  .hero{padding-top:84px;padding-bottom:24px;gap:24px}
+  .hero-showcase{padding-bottom:0}
+  #projects{padding-top:28px}
+}
 @media print{.hero-showcase,.project-details>summary,.skills-details{display:none}.project-details:not([open])>.project-details-content{display:block}.client-highlights{break-inside:avoid}}
 /* Keep the resume entry and every mobile navigation action inside the screen. */
 @media(max-width:1000px){.navlinks{width:min(520px,calc(100% - 20px));gap:2px}.navlinks a{flex:1;min-width:0;justify-content:center;padding-inline:8px;white-space:normal;text-align:center;line-height:1.5}}
